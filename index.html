@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="filter-buttons">
+    <button onclick="filterGallery('all')">All</button>
+    <button onclick="filterGallery('nature')">Nature</button>
+    <button onclick="filterGallery('people')">People</button>
+    <button onclick="filterGallery('abstract')">Abstract</button>
+  </div>
+
+  <div class="gallery">
+    <div class="item" data-category="nature"><img src="pexels-jonaskakaroto-736230.jpg" alt="Nature"></div>
+    <div class="item" data-category="people"><img src="pexels-hillaryfox-1595391.jpg" alt="People"></div>
+        <div class="item" data-category="abstract"><img src="pexels-anniroenkae-2693212.jpg" alt="Abstract"></div>
+            <div class="item" data-category="nature"><img src="pexels-pixabay-68507.jpg" alt="Nature"></div>
+    <div class="item" data-category="people"><img src="pexels-meperdinaviagem-2064826.jpg" alt="People"></div>
+    <div class="item" data-category="abstract"><img src="pexels-steve-2130475.jpg" alt="Abstract"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
